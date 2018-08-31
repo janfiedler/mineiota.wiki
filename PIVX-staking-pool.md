@@ -1,8 +1,3 @@
-# IOTA Faucet
-Get IOTA through PIVX staking pool
-
-Live on: [https://mineiota.com](https://mineiota.com/)
-
 ##  How it Works
 * When you are mining monero, you also get as reward shares in PIVX staking pool. This will build you passive income of the iota from staking.
 * Mineiota.com run PIVX staking node, when node mint new block is rewarded with 2 PIVX. It is represented as 200 000 000 new shares in pool (Smallest unit of PIVX is 0.00000001, it is equal to 1 share). 
