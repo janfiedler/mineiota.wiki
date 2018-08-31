@@ -1,4 +1,3 @@
-# IOTA Faucet
 IOTA Faucet - Get IOTA through mining Monero and PIVX staking pool
 
 Live on: [https://mineiota.com](https://mineiota.com/)
