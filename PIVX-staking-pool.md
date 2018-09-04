@@ -8,7 +8,7 @@
 ##  How get more PIVX staking pool shares?
 * As bonus for every confirmed withdraw of iota.
 * Winner jackpot prize.
-* Staking reward from pool (coming soon).
+* Staking reward from pool.
 * From mining monero (coming soon).
 
 ##  Why PIVX staking pool?
