@@ -25,7 +25,7 @@ This situation is also happen to everyone who is mining monero directly and than
 * 1% is exchnaged as PIVX pool share bonus to user account.
 * 1% Sended to donate address of current session on http://field.deviota.com/ for support all nodes operators.
 
-* Math (((xmrBtc*payoutPer1MHashes)/1000000)/(miotaBtc/1000000))/(100/80))*256) part of (100/80) representing 20% fee.
+* Math (((xmrBtc*payoutPer1MHashes)/1000000)/(miotaBtc/1000000))/(100/85))*256) part of (100/85) representing 15% fee.
 
 ## Issues
 If you have some issues, or ideas. Please be welcome uses tab Issues here on github. I try answer soon as posible
