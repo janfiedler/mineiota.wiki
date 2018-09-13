@@ -17,12 +17,12 @@ take your address, do login again and make new withdraw request.
 
 ## FEES
 * 30% fee is deducated on coinhive.com.
-* From the rest is taken 20%.
-* 5% is exchnaged to user account as PIVX pool share.
+* From the rest is taken 15%.
 * 10% is returned back to faucet for cover price volatility on market. Because there is waiting  time around 30+ days to get reward from coinhive and price is changing every minute. It is very easy to get to situation when you somebody get paid, but price is so different when XMR is changed to BTC and than to IOTA. This make losing funds. For example when you tak out your profit when price of IOTA is 4 USD, and than drop to 3,2 USD. And after that is made exchange from XMR to BTC to IOTA, this is 25% drop. So if fee is only 10% rest of 15% from all funds is gone. For long term functionality is necessary cover this moves.
 This situation is also happen to everyone who is mining monero directly and than want make exchange for different coin. If in this time big moves happen until you get coins to exchange, you will lose also.
-* 2% IOTA jackpot.
-* 2% PIVX pool share jackpot.
+* 2% added to IOTA jackpot.
+* 1% added to PIVX pool share jackpot.
+* 1% is exchnaged as PIVX pool share bonus to user account.
 * 1% Sended to donate address of current session on http://field.deviota.com/ for support all nodes operators.
 
 * Math (((xmrBtc*payoutPer1MHashes)/1000000)/(miotaBtc/1000000))/(100/80))*256) part of (100/80) representing 20% fee.
