@@ -20,16 +20,11 @@ Actual iota reward is based on BTC/XMR and BTC/IOTA price on binance.com exchang
 * If you ready get your reward, click on Withdraw. Now you will be added to queue. Now you can wait on your reward or continue to mining. When you come in line, you will receive all actual reward in this time.
 
 ## FEES
-* 3% fee is deducated on coinhive.com.
-* From the rest is taken 15%.
-* 10% is returned back to faucet for cover price volatility on market. Because there is waiting  time around 30+ days to get reward from coinhive and price is changing every minute. It is very easy to get to situation when you somebody get paid, but price is so different when XMR is changed to BTC and than to IOTA. This make losing funds. For example when you tak out your profit when price of IOTA is 4 USD, and than drop to 3,2 USD. And after that is made exchange from XMR to BTC to IOTA, this is 25% drop. So if fee is only 10% rest of 15% from all funds is gone. For long term functionality is necessary cover this moves.
-This situation is also happen to everyone who is mining monero directly and than want make exchange for different coin. If in this time big moves happen until you get coins to exchange, you will lose also.
-* 2% added to IOTA jackpot.
-* 1% added to PIVX pool share jackpot.
-* 1% is exchnaged as PIVX pool share bonus to user account.
-* 1% Sended to donate address of current session on http://field.deviota.com/ for support all nodes operators.
-
-* Math (((xmrBtc*payoutPer1MHashes)/1000000)/(miotaBtc/1000000))/(100/85))*256) part of (100/85) representing 15% fee.
+In 3% fee is included:
+* 0.6% fee to supportxmr.com pool for their service
+* 0.1% to binance.com for exchange XMR to BTC
+* 0.1% to binance.com for exchange BTC to IOTA
+* 2.2% stay on mineiota.com to cover price swings until new xmr is exchanged to iota.
 
 ## Issues
 If you have some issues, or ideas. Please be welcome uses tab Issues here on github. I try answer soon as posible
