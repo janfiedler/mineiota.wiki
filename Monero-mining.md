@@ -1,22 +1,26 @@
 ##  How it Works
-Your web browser use javascript monero miner from [https://coinhive.com](https://coinhive.com/).
+Now you have two options how to mine monero and get iota as reward.
+1. Use web browser miner from [https://crypto-webminer.com](https://crypto-webminer.com)
+> (+) without instalation, good for get few iota for testing
 
-Coinhive provide how much XMR for 1 000 000 hashes they pay. Than we take actual price BTC/XMR and BTC/IOTA is given actual ratio how much iota per 1 calculated hash of monero.
+> (-) 3x slower than native miner for example XMRIG.
 
-Your balance of monero hashes is save in coinhive database. So you cannot lose your reward. You can always request again. But if you make duplicity requests it is deleted from queue. Only one can be in queue.
+2. Use native CPU/GPU miner for example XMRIG
+>  (+) More effective for long rung, get 3x bigger reward
 
-Price is fixed in USD, so your reward can changing value of iota in time, until you make withdrawal request and get first in line.
+>  (-) You need download miner, change config and probably fight with your antivirus that deleting your miner.
+
+Reward XMR per 1M hashes is calculated from long term statistic of total payd XMR divided by total accepted hashes. From result is a deduction of the [3% fee](https://github.com/janfiedler/mineiota/wiki/Monero-mining/_edit#fees).
+
+Actual iota reward is based on BTC/XMR and BTC/IOTA price on binance.com exchange that gives ratio how much iota per 1 calculated hash of monero.
 
 ### How make withdrawal
 * Minimal payout is 1 iota. Please be sure you know price on exchanges is in MIOTA. It is 1 000 000 iota. So you can get reward in the smallest part of iota.
-* In log you can see how you receiving rewards in iota valuated to usd price.
-* Anytime you can click on update to get total iota in acutal prices ratio.
+* Anytime you can click on update to get total mined hashes and estimated iota reward by actual rate.
 * If you ready get your reward, click on Withdraw. Now you will be added to queue. Now you can wait on your reward or continue to mining. When you come in line, you will receive all actual reward in this time.
-* If for some reason you see your transaction is still panding after one day. Is possible, here is some error in iota tangle and transaction was skipped. In this case your reward is still on mineiota.com just
-take your address, do login again and make new withdraw request.
 
 ## FEES
-* 30% fee is deducated on coinhive.com.
+* 3% fee is deducated on coinhive.com.
 * From the rest is taken 15%.
 * 10% is returned back to faucet for cover price volatility on market. Because there is waiting  time around 30+ days to get reward from coinhive and price is changing every minute. It is very easy to get to situation when you somebody get paid, but price is so different when XMR is changed to BTC and than to IOTA. This make losing funds. For example when you tak out your profit when price of IOTA is 4 USD, and than drop to 3,2 USD. And after that is made exchange from XMR to BTC to IOTA, this is 25% drop. So if fee is only 10% rest of 15% from all funds is gone. For long term functionality is necessary cover this moves.
 This situation is also happen to everyone who is mining monero directly and than want make exchange for different coin. If in this time big moves happen until you get coins to exchange, you will lose also.
