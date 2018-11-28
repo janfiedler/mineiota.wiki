@@ -1,14 +1,20 @@
 ##  How it Works
-* When you are mining monero, you also get change to win jackpot with reward shares in PIVX staking pool. This will build you passive income of the iota from staking.
+* Running PIVX pool give you opportunity make more iota passively, by staking PIVX.
+* How often you get reward? It depend on size of pool and luck. You can make your own estimation by looking to staking history on pool or directly on PIVX pool address [DKRXNsm3gqcycWN4gM9jdC8GTFGnZ8vt8x](https://chainz.cryptoid.info/pivx/address.dws?DKRXNsm3gqcycWN4gM9jdC8GTFGnZ8vt8x)
+* How much you get as reward from staking? Use your public iota address to login and you will se your balance and future reward.
+![](https://mineiota.com/images/pivx-staking-pool-balance-reward.png)
+
+* When you are mining monero, you are getting bonus in PIVX to pool based on your speed. You also have chance to win jackpot to get more PIVX in staking pool. This will build you passive income of the iota from staking.
 * Mineiota.com run PIVX staking node, when node mint new block is rewarded with 2 PIVX. It is represented as 200 000 000 new shares in pool (Smallest unit of PIVX is 0.00000001, it is equal to 1 share). 
 * You get additional shares by portion of your actual shares in PIVX staking pool. For example if pool staking 1000 PIVX. It is equal to 100 000 000 000 shares and you own
 10 000 shares (0,0001 PIVX). Your reward from minted block is (200 000 000 / 100 000 000 000) * 10 000 = 2O new shares. Now you are staking with 10 020 shares.
 * In future will be possible exchange your PIVX shares to Monero hashes and back.
 
 ##  How get more PIVX staking pool shares?
-* Winner jackpot prize.
-* Staking reward from pool.
-* Exchange for monero hashes (coming soon).
+* Exchange monero hashes to PIVX
+* Bonus from your mining based on your speed
+* Win jackpot prize.
+* From staking you get more PIVX, that you can anytime exchange to IOTA.
 
 ##  Why PIVX staking pool?
 It is example how get passively more iota by staking another crypto coin, which you earned as reward from mining different proof of work coin. It is also for teaching purpose to show benefits of feeless IOTA network. Because with PIVX even with low burned fees, it is imposible send you so small reward. But with IOTA it is possible.
