@@ -2,6 +2,7 @@
 * Running PIVX pool give you opportunity make more iota passively, by staking PIVX.
 * How often you get reward? It depend on size of pool and luck. You can make your own estimation by looking to staking history on pool or directly on PIVX pool address [DKRXNsm3gqcycWN4gM9jdC8GTFGnZ8vt8x](https://chainz.cryptoid.info/pivx/address.dws?DKRXNsm3gqcycWN4gM9jdC8GTFGnZ8vt8x)
 * How much you get as reward from staking? Use your public iota address to login and you will se your balance and future reward.
+
 ![](https://mineiota.com/images/pivx-staking-pool-balance-reward.png)
 
 * When you are mining monero, you are getting bonus in PIVX to pool based on your speed. You also have chance to win jackpot to get more PIVX in staking pool. This will build you passive income of the iota from staking.
