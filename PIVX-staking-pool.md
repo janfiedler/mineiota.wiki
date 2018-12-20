@@ -11,6 +11,20 @@
 10 000 shares (0,0001 PIVX). Your reward from minted block is (200 000 000 / 100 000 000 000) * 10 000 = 2O new shares. Now you are staking with 10 020 shares.
 * In future will be possible exchange your PIVX shares to Monero hashes and back.
 
+## How much IOTA I get for staked PIVX?
+Your PIVX is exchanged to BTC, than BTC is exchanged to IOTA. This all is without fee.
+
+Math: (PIVX_BTC_price*USER_PIVX_BALANCE)/(Miota_BTC_price/1000000)
+
+* PIVX_BTC_price = 0.00017050 PIVX/BTC
+* USER_PIVX_BALANCE= 0.5 PIVX
+* Miota_BTC_price = 0.00007825 Miota/BTC
+* (0.00017050 * 0,5)/(0.00007825/1000000)
+*  0,00008525/0,00000000007828
+* result of exchange = 1089039,34593766 rounded down to 1089039 IOTA.
+
+So you get 1089039 IOTA a.k. 1,089039 Miota for 0,5PIVX
+
 ##  How get more PIVX staking pool shares?
 * Exchange monero hashes to PIVX
 * Bonus from your mining based on your speed
