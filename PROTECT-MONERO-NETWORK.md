@@ -6,7 +6,9 @@ You can gear up your CPU in your computer, mobile or IOT device and begin protec
 Download / Build favorite Monero miner for your platform. Change config and probably fight with your antivirus that deleting your miner.
 
 Example configuration for [XMRIG](https://github.com/xmrig/xmrig/releases)
+> `
 "url": "xmrproxy.mineiota.com:8100", "user": "YOUR IOTA PUBLIC ADDRESS", "pass": "YOUR UNIQUE PROTECTOR NAME"
+`
 
 XMR protector reward per 1 milion hashes is calculated from 3-days average of total paid XMR divided by total accepted hashes from variation of pools. 
 
